@@ -1,4 +1,4 @@
-## Welcome to the resource-exchange wiki!
+## Welcome to the Resource Exchange wiki!
 
 You can find the [MVP list](https://github.com/sal-wav/resource-exchange/wiki/MVP-List) and [database schema](https://github.com/sal-wav/resource-exchange/wiki/Schema).
 
