@@ -5,16 +5,16 @@
 * As a user, I want to login to resource exchange, so that I can view fundraisers I'm organizing, supporting, or search for other fundraisers.
 
 # Demo User
-* As a user, I want to be able to quickly demo the resource exchange app via accessing it with the demo user login option.
+* As a user, I want to demo the resource exchange app via the demo user login option.
 
-# Home
-* As a user, I want to view a fundraiser feed with previews to fundraisers.
+# Fundraiser
+* As a user, I want to be able to create fundraisers.
 
 # Search
-* As a user, I want to search for fundraisers, and see a results page with relevant fundraiser previews.
+* As a user, I want to search for other users' fundraisers, and see a results page with relevant fundraiser previews.
 
 # Categories
 * As a user, I want to see fundraiser previews, organized by categories.
 
 # Exchanges
-* As a user, I want to view exchange options on fundraiser pages, for different amounts people contribute to my fundraiser.
+* As a user, I want to view exchange options on fundraiser pages, for different amounts people contribute to a fundraiser.
